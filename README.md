@@ -1,6 +1,6 @@
 # Joomla CVEs
 
-PoCs for 20 publicly disclosed Joomla extension vulnerabilities. I verified the CVE records as **PUBLISHED** in the official CVE API on 2026-12-03. The scripts use my local Joomla lab at `127.0.0.1:8890` and may require a specific extension version, fixture, or test account.
+PoCs for 20 publicly disclosed Joomla extension vulnerabilities.
 
 ## Findings by extension
 
