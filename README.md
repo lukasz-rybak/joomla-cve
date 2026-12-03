@@ -1,6 +1,6 @@
 # Joomla CVEs
 
-PoCs for 20 publicly disclosed Joomla extension vulnerabilities.
+I research security issues in Joomla extensions. This repository contains technical notes and PoC scripts for the vulnerabilities I have disclosed.
 
 ## Findings by extension
 
@@ -79,8 +79,3 @@ PoCs for 20 publicly disclosed Joomla extension vulnerabilities.
 |---|---|---|
 | [CVE-2026-129411](https://www.cve.org/CVERecord?id=CVE-2026-129411) | SQL injection in frontend data-view filters | [Read](CVE-2026-129411/README.md) |
 
-## Scope
-
-These PoCs reproduce behavior in a controlled local Joomla installation. They do not include vendor installers, database dumps, account credentials, cookies, or private disclosure packets. Parameters and fixture IDs are lab examples; successful reproduction depends on the configuration described in each CVE record.
-
-The CVE links above are the publication and affected-version authority. The proof scripts are research artifacts, not compatibility guarantees for other versions.
